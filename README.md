@@ -47,7 +47,7 @@ SitePitch Live helps web agencies and freelancers find local businesses that do 
 - 🌐 Website: https://sitepitch.live
 - 💬 WhatsApp Channel: https://whatsapp.com/channel/0029VbCg3Z0HgZWDn6E7mL1U
 - 📧 Email: sitepitch.live@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/sitepitch-live-live-a76a923b2
+- 💼 LinkedIn: https://www.linkedin.com/in/sitepitch-live-live-a76a09457
 - ▶️ YouTube: https://www.youtube.com/@sitepitchlive
 - 𝕏 X: https://x.com/sitepitchlxv
 - 📸 Instagram: https://www.instagram.com/sitepitch.live
