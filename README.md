@@ -1,16 +1,61 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sitepitch-live/sitepitch-live** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# SitePitch Live
 
-Here are some ideas to get you started:
+### AI Lead Generation Software for Web Agencies & Freelancers Worldwide
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Find businesses without websites. Send live demo websites. Close clients on WhatsApp.**
+
+[![Website](https://img.shields.io/badge/Website-sitepitch.live-6C3BFF?style=for-the-badge)](https://sitepitch.live)
+[![WhatsApp Channel](https://img.shields.io/badge/WhatsApp-Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbCg3Z0HgZWDn6E7mL1U)
+[![Email](https://img.shields.io/badge/Email-sitepitch.live%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sitepitch.live@gmail.com)
+
+</div>
+
+---
+
+## What SitePitch Does
+
+SitePitch Live helps web agencies and freelancers find local businesses that do not have a website, prepare a live demo website for them, and start a conversation on WhatsApp — so outreach begins with something real to show, not just a pitch.
+
+## How It Works
+
+1. **Find** — Discover businesses without websites in your target area or niche.
+2. **Demo** — Prepare a live demo website tailored to the business.
+3. **Pitch** — Send the demo and follow up on WhatsApp to close the client.
+
+## Features
+
+- Lead discovery focused on businesses without websites
+- Live demo websites you can share before the first call
+- WhatsApp-first outreach workflow for agencies and freelancers
+- Built for client acquisition, demos, and follow-ups in one place
+- Works for agencies and freelancers serving clients worldwide
+
+## Who It's For
+
+- Web design & development agencies
+- Freelance web designers and developers
+- Local-business marketing teams looking for website clients
+
+## Links
+
+- 🌐 Website: https://sitepitch.live
+- 💬 WhatsApp Channel: https://whatsapp.com/channel/0029VbCg3Z0HgZWDn6E7mL1U
+- 📧 Email: sitepitch.live@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/company/sitepitch-live/
+- ▶️ YouTube: https://www.youtube.com/@SitePitchLive
+- 𝕏 X: https://x.com/SitePitchLive
+- 📸 Instagram: https://www.instagram.com/sitepitch.live/
+
+## Location
+
+Worldwide · Pakistan
+
+---
+
+<div align="center">
+
+**SitePitch Live — Find. Demo. Close.**
+
+</div>
