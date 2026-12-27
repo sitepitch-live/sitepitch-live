@@ -38,15 +38,19 @@ SitePitch Live helps web agencies and freelancers find local businesses that do 
 - Freelance web designers and developers
 - Local-business marketing teams looking for website clients
 
+## Repositories
+
+- [Website Demo Templates](https://github.com/sitepitch-live/sitepitch-live-website-demo-templates) — demo-template approach for pitching local businesses without websites
+
 ## Links
 
 - 🌐 Website: https://sitepitch.live
 - 💬 WhatsApp Channel: https://whatsapp.com/channel/0029VbCg3Z0HgZWDn6E7mL1U
 - 📧 Email: sitepitch.live@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/company/sitepitch-live/
-- ▶️ YouTube: https://www.youtube.com/@SitePitchLive
-- 𝕏 X: https://x.com/SitePitchLive
-- 📸 Instagram: https://www.instagram.com/sitepitch.live/
+- 💼 LinkedIn: https://www.linkedin.com/in/sitepitch-live-live-a76a923b2
+- ▶️ YouTube: https://www.youtube.com/@sitepitchlive
+- 𝕏 X: https://x.com/sitepitchlxv
+- 📸 Instagram: https://www.instagram.com/sitepitch.live
 
 ## Location
 
