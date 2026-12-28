@@ -54,8 +54,8 @@ SitePitch Live helps web agencies and freelancers find local businesses that do 
 - ▶️ YouTube: https://www.youtube.com/@sitepitchlive
 - 𝕏 X: https://x.com/sitepitchlxv
 - 📸 Instagram: https://www.instagram.com/sitepitch.live
-- - daily.dev: https://daily.dev/sitepitchlive
-  - - Reddit: https://www.reddit.com/user/sitepitchlive/
+- daily.dev: https://daily.dev/sitepitchlive
+- Reddit: https://www.reddit.com/user/sitepitchlive/
 
 ## Location
 
